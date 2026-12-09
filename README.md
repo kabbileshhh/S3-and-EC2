@@ -1,8 +1,8 @@
-<img width="1420" height="652" alt="image" src="https://github.com/user-attachments/assets/86c69b35-c1d6-47cd-a1ca-b9432bd2bfa1" /># Experiment No. 2: CLOUD STORAGE CREATION (S3) AND LAUNCHING AN EC2 INSTANCE IN AWS
+# Experiment No. 2: CLOUD STORAGE CREATION (S3) AND LAUNCHING AN EC2 INSTANCE IN AWS
 
 ## DATE: 10/11/26
 ## NAME: KABBILESH S
-## REG NO: 212225040304
+## REG NO: 212225240063
 
 
 ## Aim
@@ -45,7 +45,7 @@ Log in using the following method:
 - Enter the AWS password.
 - Complete the verification process.
 ## Output
-https://github.com/Sporchezian/S3-and-EC2/edit/main/README.md
+<img width="1420" height="652" alt="image" src="https://github.com/user-attachments/assets/86c69b35-c1d6-47cd-a1ca-b9432bd2bfa1" />
 ### Step 3
 Type S3 in the search box.
 
