@@ -1,134 +1,171 @@
-# CLOUD-STORAGE-CREATION-S3-AND-LAUNCHING-AN-EC2-INSTANCE-IN-AWS-
+<img width="1420" height="652" alt="image" src="https://github.com/user-attachments/assets/86c69b35-c1d6-47cd-a1ca-b9432bd2bfa1" /># Experiment No. 2: CLOUD STORAGE CREATION (S3) AND LAUNCHING AN EC2 INSTANCE IN AWS
+
+## DATE: 10/11/26
+## NAME: KABBILESH S
+## REG NO: 212225040304
+
+
 ## Aim
-To create an Amazon S3(Simple Storage Service) bucket for cloud storage and launch a virtual machine using Amazon EC2 (Elastic Compute Cloud) in the AWS Management Console.
+To create an Amazon S3 bucket for cloud storage and launch a virtual machine using Amazon EC2 in the AWS Management Console.
+
 ## Objectives
 After completing this experiment, students will be able to:
-•	Understand AWS Cloud Storage (Amazon S3). 
-•	Create and manage S3 buckets. 
-•	Upload and organize files in cloud storage. 
-•	Launch an EC2 virtual server. 
-•	Connect to an EC2 instance. 
-•	Understand cloud computing infrastructure services. 
+- Understand AWS Cloud Storage (Amazon S3).
+- Create and manage S3 buckets.
+- Upload and organize files in cloud storage.
+- Launch an EC2 virtual server.
+- Connect to an EC2 instance.
+- Understand cloud computing infrastructure services.
 ## Software Requirements
-•	Laptop/Desktop 
-•	Internet Connection 
-•	AWS Academy Learner Account / AWS Free Tier Account 
-•	Modern Web Browser (Chrome/Edge) 
-
+- Laptop/Desktop
+- Internet Connection
+- AWS Academy Learner Account / AWS Free Tier Account
+- Modern Web Browser (Chrome/Edge)
 ## Theory
-Amazon S3 (Simple Storage Service)
+### Amazon S3 (Simple Storage Service)
 Amazon S3 is an object storage service provided by AWS that stores unlimited amounts of data with high durability and availability.
-### Features
-•	Unlimited Storage 
-•	99.999999999% (11 9's) durability 
-•	High Availability 
-•	Secure Storage 
-•	Versioning 
-•	Lifecycle Management 
-•	Encryption
-<img width="370" height="277" alt="image" src="https://github.com/user-attachments/assets/a4d1c26c-4df4-49e1-ab15-71f46521de5e" />
- 
-## Part A – Creating an Amazon S3 Bucket
+
+#### Features
+- Unlimited Storage
+- 99.999999999% (11 9's) durability
+- High Availability
+- Secure Storage
+- Versioning
+- Lifecycle Management
+- Encryption
+# Part A – Creating an Amazon S3 Bucket
 ### Step 1
-Open the AWS console.
-URL: https://aws.amazon.com/console/
+Open the AWS console. URL: https://aws.amazon.com/console/
+
 ### Step 2
 Log in using the following method:
-•	Click Sign in using root user email. 
-•	Enter the registered email address. 
-•	Enter the AWS password. 
-•	Complete the verification process. 
+
+- Click Sign in using root user email.
+- Enter the registered email address.
+- Enter the AWS password.
+- Complete the verification process.
+## Output
+https://github.com/Sporchezian/S3-and-EC2/edit/main/README.md
 ### Step 3
 Type S3 in the search box.
 
 ### Step 4
 Click Amazon S3.
+
 ### Step 5
 Click Create bucket.
 
 ### Step 6
 Enter the following details.
-Parameter	Value
-Bucket type	General purpose
-Bucket name	student-cloud-storage-001
-AWS Region	Asia Pacific (Mumbai)
+| Parameter   | Value                     |
+|------------|---------------------------|
+| Bucket Type | General Purpose          |
+| Bucket Name | student-cloud-storage-001 |
+| AWS Region  | Asia Pacific (Mumbai)    |
+| Service     | Amazon S3                | 
 
 ### Step 7
 Leave the remaining settings unchanged.
+
 ### Step 8
 Click Create bucket.
+
 ### Step 9
 Click Upload.
+
 ### Step 10
 Upload the following files:
-•	PDF file 
-•	Word document 
-•	Image file 
+
+- PDF file
+- Word document
+- Image file
 ### Example
 student-cloud-storage-001
+
 │
+
 ├── Cloud.pdf
+
 ├── Assignment.docx
+
 ├── Image.jpg
-└── Notes.pdf
-## OUTPUT 
 
-<img width="603" height="258" alt="image" src="https://github.com/user-attachments/assets/02094d20-faad-4ca9-8616-8e2efcd0b813" />
+└── Notes.pdf Screenshot 2026-09-02 090823
+
+## Output
+<img width="1361" height="660" alt="Screenshot 2026-12-10 000137" src="https://github.com/user-attachments/assets/0484a226-eecf-4700-b543-7b05c9af43b5" />
 
 
 
-## Part B – Launching an Amazon EC2 Instance
+# Part B – Launching an Amazon EC2 Instance
 ### Step 1
 Type EC2 in the AWS search bar.
+
 ### Step 2
 Open the EC2 Dashboard.
+
 ### Step 3
 Click Launch instance.
+
 ### Step 4
-Enter the instance name.
+Enter the instance name. 
+
 CloudLabVM
 
 ### Step 5
 Select the operating system.
-•	Amazon Linux 2023 
-•	Ubuntu Server 
+
+- Amazon Linux 2023
+- Ubuntu Server
 ### Step 6
 Select the instance type.
+
 t3.micro
 
 ### Step 7
 Create a key pair.
-Parameter	Value
-Key pair name	CloudLabKey
-Key pair type	RSA
-File format	.pem
+
+| Parameter      | Value       |
+|----------------|------------|
+| Key pair name  | CloudLabKey |
+| Key pair type  | RSA         |
+| File format    | .pem        |
+
 
 ### Step 8
 Download the CloudLabKey.pem file.
 
 ### Step 9
 Configure the network settings.
+
 ✅ Allow SSH traffic (Port 22)
+
 ✅ Allow HTTP traffic (Port 80)
+
 ✅ Allow HTTPS traffic (Port 443)
+
 ### Step 10
-Set the storage size.
-8 GiB
+Set the storage size. 8 GiB
 
 ### Step 11
 Click Launch instance.
 
 ### Step 12
-Wait until the status changes.
-Pending
-   ↓
+Wait until the status changes. 
+
+Pending 
+
+↓ 
+
 Running
-## OUTPUT 
 
-<img width="1911" height="811" alt="Screenshot 2026-10-31 084042" src="https://github.com/user-attachments/assets/bfadc959-be28-4140-b59b-cfcc320b34d2" />
+## Output
 
- 
-## Connecting to the EC2 Instance
+<img width="1347" height="652" alt="Screenshot 2026-12-10 000543" src="https://github.com/user-attachments/assets/2a6abbd0-71db-487f-ad93-792562e507e8" />
+
+
+# Connecting to the EC2 Instance
+
 ### Step 1
 Open EC2.
 
@@ -145,17 +182,15 @@ Select EC2 Instance Connect.
 Click Connect.
 
 ### Step 6
-Execute the following command:
-echo "Hello AWS"
+Execute the following command: echo "Hello AWS"
 
 ## Output
+<img width="1362" height="652" alt="Screenshot 2026-12-10 000810" src="https://github.com/user-attachments/assets/d5634c14-f148-4357-ab38-e42edc213cec" />
 
-Hello AWS
 
-<img width="1917" height="543" alt="image" src="https://github.com/user-attachments/assets/e71f1d1e-e09c-4d8a-8d9b-3b7111e9f69f" />
 
- 
-## Stopping the EC2 Instance
+# Stopping the EC2 Instance
+
 ### Step 1
 Open EC2.
 
@@ -171,20 +206,26 @@ Click Instance state.
 ### Step 5
 Click Stop instance.
 
-Status
-Running
-   ↓
+Status Running
+
+↓
+
 Stopping
-   ↓
+
+↓
+
 Stopped
 
-<img width="602" height="268" alt="image" src="https://github.com/user-attachments/assets/62a03e37-ceb3-42c9-8133-8f3314c67485" />
+## Output
+<img width="1420" height="652" alt="Screenshot 2026-12-10 001042" src="https://github.com/user-attachments/assets/fe946d42-9553-4342-a0f3-a7d96501eca9" />
 
- 
-Logging Out of AWS
-1.	Click the profile icon in the upper-right corner. 
-2.	Select Sign out. 
 
-## Result
+
+# Logging Out of AWS
+
+1. Click the profile icon in the upper-right corner.
+
+2. Select Sign out.
+
+### Result
 The Amazon S3 bucket was created successfully, files were uploaded, an EC2 instance was launched, and the virtual machine was connected successfully.
-
